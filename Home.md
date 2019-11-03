@@ -2,6 +2,8 @@ Automated Stock Trading Algorithm					Release date: 11/2/19
 Developed by GiveMeSite INC					Versioning:      V1.2 
 Open Source  -GPL
 
+***
+
 Download: LINK
 Updates: Link
 
